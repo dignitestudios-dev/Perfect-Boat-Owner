@@ -39,7 +39,7 @@ const AccountCreateSuccess = ({ isOpen, setIsOpen }) => {
             Congratulations
           </h1>
           <span className="text-[16px] leading-[21.6px] text-white font-normal text-center">
-            Your 120-day free trial has started. Once the trial ends, you will
+            Your 30-days free trial has started. Once the trial ends, you will
             be charged the annual license fee and for all active users at that
             time.
           </span>

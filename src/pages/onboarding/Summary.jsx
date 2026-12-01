@@ -73,7 +73,7 @@ const Summary = () => {
 
                 <span className="text-[16px] font-normal leading-5 text-white">
                   {/* {summary?.subscriptionPlan?.description} */}
-                  Rest assured, you won't be charged today! Your 120-day free
+                  Rest assured, you won't be charged today! Your 30-days free
                   trial begins immediately, giving you plenty of time to explore
                   the full benefits of the plan before any billing occurs.
                 </span>
@@ -127,7 +127,7 @@ const Summary = () => {
                   ${summary?.subscriptionPlan?.annualPrice}
                 </span>
                 <span className="text-[10px] font-normal leading-[0px] text-white">
-                  /year
+                  /month
                 </span>
               </div>
             </div>

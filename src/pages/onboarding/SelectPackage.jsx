@@ -114,7 +114,7 @@ const SelectPackage = () => {
                     {subscriptions[0]?.annualPrice}
                   </span>
                   <span className="text-[14px] font-normal text-white">
-                    /Year
+                    /month
                   </span>
                   {subscriptions[0]?.isTrail && (
                     <span className="absolute -top-4 right-6 text-[12px] font-medium text-slate-700 bg-slate-200 p-1 rounded-3xl">
